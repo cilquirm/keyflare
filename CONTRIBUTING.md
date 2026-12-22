@@ -72,7 +72,7 @@ pnpm run typecheck    # type-check all packages
 pnpm run lint         # lint all packages
 ```
 
-Build individual packages with `pnpm --filter @keyflare/<package> build` (e.g. `@keyflare/shared`, `@keyflare/server`, `@keyflare/cli`).
+Build individual packages with `pnpm --filter <package-name> build` (e.g. `@keyflare/shared`, `@keyflare/server`, `@cilquirm/kfl`).
 
 ## Database migrations
 

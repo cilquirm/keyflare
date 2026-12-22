@@ -9,7 +9,7 @@
     "dev:init": "tsx packages/cli/scripts/local-dev.ts init",
     "dev:server": "tsx packages/cli/scripts/local-dev.ts server",
     "studio": "pnpm --filter @keyflare/server db:studio",
-    "setup": "pnpm install && pnpm --filter @keyflare/cli build:fast && pnpm install",
+    "setup": "pnpm install && pnpm --filter @cilquirm/kfl build:fast && pnpm install",
     "build": "pnpm -r build",
     "lint": "pnpm -r lint",
     "test": "pnpm -r test",

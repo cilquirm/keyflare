@@ -1,6 +1,8 @@
 ![Cover](https://github.com/keyflare-labs/keyflare/blob/main/docs/assets/logo-landscape.png?raw=true)
 
-[![NPM](https://nodei.co/npm/@keyflare/cli.png?compact=true)](https://npmjs.org/package/@keyflare/cli)
+[![NPM](https://nodei.co/npm/@cilquirm/kfl.png?compact=true)](https://npmjs.org/package/@cilquirm/kfl)
+
+> **Unofficial fork** of [`@keyflare/cli`](https://www.npmjs.com/package/@keyflare/cli), published from [cilquirm/keyflare](https://github.com/cilquirm/keyflare). It adds a missing dependency that broke `kfl init` on fresh installs. Uninstall `@keyflare/cli` first, because both packages provide the `kfl` command.
 
 **`kfl` — the CLI for Keyflare, the open-source secrets manager built entirely on Cloudflare. Runs on a free Cloudflare account.**
 
@@ -11,7 +13,7 @@
 ## Installation
 
 ```bash
-npm install -g @keyflare/cli
+npm install -g @cilquirm/kfl
 ```
 
 ## Quick Start

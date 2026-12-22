@@ -1,7 +1,9 @@
 ![Cover](https://github.com/keyflare-labs/keyflare/blob/main/docs/assets/logo-landscape.png?raw=true)
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/keyflare/keyflare)
-[![NPM](https://nodei.co/npm/@keyflare/cli.png?compact=true)](https://npmjs.org/package/@keyflare/cli)
+[![NPM](https://nodei.co/npm/@cilquirm/kfl.png?compact=true)](https://npmjs.org/package/@cilquirm/kfl)
+
+> **Unofficial fork** of [`@keyflare/cli`](https://www.npmjs.com/package/@keyflare/cli), published from [cilquirm/keyflare](https://github.com/cilquirm/keyflare). It adds a missing dependency that broke `kfl init` on fresh installs. Uninstall `@keyflare/cli` first, because both packages provide the `kfl` command.
 
 **Open-source secrets manager built entirely on Cloudflare.**
 
@@ -28,7 +30,7 @@ Keyflare is a **free, self-hosted secrets manager** (like [Doppler](https://dopp
 
 ```bash
 # Install the CLI
-npm install -g @keyflare/cli
+npm install -g @cilquirm/kfl
 
 # Deploy Keyflare to your Cloudflare account
 kfl init

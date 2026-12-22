@@ -172,7 +172,7 @@ pnpm run build
 # Build individual packages
 pnpm --filter @keyflare/shared build
 pnpm --filter @keyflare/server build   # type-check only
-pnpm --filter @keyflare/cli build      # tsup → dist/index.js
+pnpm --filter @cilquirm/kfl build      # tsup → dist/index.js
 ```
 
 ## Type Checking
@@ -183,7 +183,7 @@ pnpm run typecheck
 
 # Individual packages
 pnpm --filter @keyflare/server typecheck
-pnpm --filter @keyflare/cli typecheck
+pnpm --filter @cilquirm/kfl typecheck
 ```
 
 Regenerate Worker types after changing `wrangler.jsonc`:
@@ -199,7 +199,7 @@ pnpm run lint
 
 # Individual packages
 pnpm --filter @keyflare/server lint
-pnpm --filter @keyflare/cli lint
+pnpm --filter @cilquirm/kfl lint
 pnpm --filter @keyflare/shared lint
 ```
 

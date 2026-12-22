@@ -1,11 +1,12 @@
 {
-  "name": "@keyflare/cli",
-  "version": "0.0.0",
-  "description": "Keyflare CLI — kfl",
+  "name": "@cilquirm/kfl",
+  "version": "0.1.2",
+  "description": "Keyflare CLI — kfl (unofficial fork of @keyflare/cli)",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/keyflare-labs/keyflare.git"
+    "url": "git+https://github.com/cilquirm/keyflare.git",
+    "directory": "packages/cli"
   },
   "bin": {
     "kfl": "dist/index.js"
